@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Camilo Martinez - CV Interactivo",
+  "description": "Sitio web interactivo y portafolio profesional de Camilo Martínez, Arquitecto y BIM Developer de la Universidad Nacional de Colombia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
